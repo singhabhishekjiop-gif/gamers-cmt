@@ -32,7 +32,7 @@ class _SplashScreenState extends State<SplashScreen> {
       body: Center(
         child: RichText(
           text: TextSpan(
-              text: 'soci',
+              text: 'GAMERS',
               style: TextStyle(
                   fontFamily: 'Poppins',
                   color: whiteColor,
@@ -40,12 +40,12 @@ class _SplashScreenState extends State<SplashScreen> {
                   fontSize: 30.0),
               children: [
                 TextSpan(
-                  text: 'able',
+                  text: ' : CMT',
                   style: TextStyle(
                       fontFamily: 'Poppins',
-                      color: blueColor,
+                      color: redColor,
                       fontWeight: FontWeight.bold,
-                      fontSize: 34.0),
+                      fontSize: 30.0),
                 ),
               ]),
         ),
