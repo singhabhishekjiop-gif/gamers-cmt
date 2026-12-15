@@ -50,7 +50,7 @@ class _SearchUserState extends State<SearchUser> {
           },
           icon: Icon(
             Icons.arrow_back_ios_new_outlined,
-            color: greenColor,
+            color: blueColor,
           ),
         ),
         title: TextField(
@@ -60,7 +60,7 @@ class _SearchUserState extends State<SearchUser> {
             fontWeight: FontWeight.bold,
           ),
           decoration: InputDecoration(
-            hintText: 'Search Any User',
+            hintText: 'Search gamers by username...',
             hintStyle: TextStyle(
               color: whiteColor,
               fontWeight: FontWeight.bold,
@@ -73,7 +73,7 @@ class _SearchUserState extends State<SearchUser> {
           : Container(
               child: Center(
                 child: Text(
-                  'Search Any User',
+                  'FIND YOUR SQUAD',
                   style: TextStyle(
                     color: whiteColor,
                     fontWeight: FontWeight.bold,
