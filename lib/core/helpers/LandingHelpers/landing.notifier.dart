@@ -22,54 +22,50 @@ class LandingNotifier with ChangeNotifier {
 
   Widget taglineText(BuildContext context) {
     return Positioned(
-      top: 450.0,
-      left: 10.0,
-      child: Container(
-        constraints: BoxConstraints(maxWidth: 300.0),
-        child: RichText(
-          text: TextSpan(
-            text: 'Do ',
+      left: 24.0,
+      right: 24.0,
+      bottom: 190.0,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            'LEVEL UP YOUR',
             style: TextStyle(
+              fontFamily: 'Poppins',
+              color: lightColor,
+              fontWeight: FontWeight.w600,
+              letterSpacing: 3.0,
+              fontSize: 13.0,
+            ),
+          ),
+          SizedBox(height: 4.0),
+          RichText(
+            text: TextSpan(
+              text: 'GAMING ',
+              style: TextStyle(
                 fontFamily: 'Poppins',
                 color: whiteColor,
-                fontWeight: FontWeight.bold,
-                fontSize: 30.0),
-            children: [
-              TextSpan(
-                text: 'You ',
-                style: TextStyle(
-                    fontFamily: 'Poppins',
-                    color: redColor,
-                    fontWeight: FontWeight.bold,
-                    fontSize: 34.0),
+                fontWeight: FontWeight.w900,
+                fontSize: 34.0,
               ),
-              TextSpan(
-                text: 'Want ',
-                style: TextStyle(
-                    fontFamily: 'Poppins',
-                    color: blueColor,
-                    fontWeight: FontWeight.bold,
-                    fontSize: 34.0),
-              ),
-              TextSpan(
-                text: 'To ',
-                style: TextStyle(
-                    fontFamily: 'Poppins',
-                    color: yellowColor,
-                    fontWeight: FontWeight.bold,
-                    fontSize: 34.0),
-              ),
-              TextSpan(
-                text: 'Sociable ?',
-                style: TextStyle(
-                    fontFamily: 'Poppins',
-                    color: redColor,
-                    fontWeight: FontWeight.bold,
-                    fontSize: 34.0),
-              ),
-            ],
+              children: [
+                TextSpan(
+                  text: 'LIFE.',
+                  style: TextStyle(color: redColor),
+                ),
+              ],
+            ),
           ),
-        ),
+          SizedBox(height: 8.0),
+          Text(
+            'Meet gamers, build your squad and share every win.',
+            style: TextStyle(
+              fontFamily: 'Poppins',
+              color: lightColor,
+              fontSize: 13.0,
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -179,11 +175,11 @@ class LandingNotifier with ChangeNotifier {
         child: Column(
           children: [
             Text(
-              "By continuing you agree Sociable Tower's",
+              "By continuing, you agree to ASCEND's",
               style: TextStyle(color: Colors.grey.shade600, fontSize: 12.0),
             ),
             Text(
-              "Services & Privacy Policy",
+              "Terms of Service & Privacy Policy",
               style: TextStyle(color: Colors.grey.shade600, fontSize: 12.0),
             )
           ],
