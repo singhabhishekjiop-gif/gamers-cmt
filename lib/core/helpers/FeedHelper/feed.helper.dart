@@ -25,8 +25,8 @@ class FeedHelpers with ChangeNotifier {
                 .selectPostImageType(context);
           },
           icon: Icon(
-            Icons.camera_enhance_rounded,
-            color: greenColor,
+            Icons.add_a_photo_rounded,
+            color: blueColor,
           ),
         ),
       ],
@@ -45,7 +45,7 @@ class FeedHelpers with ChangeNotifier {
           )),
       title: RichText(
         text: TextSpan(
-            text: 'Sociable ',
+            text: 'ASCEND ',
             style: TextStyle(
               color: whiteColor,
               fontWeight: FontWeight.bold,
@@ -53,7 +53,7 @@ class FeedHelpers with ChangeNotifier {
             ),
             children: [
               TextSpan(
-                text: 'Feed',
+                text: 'ARENA',
                 style: TextStyle(
                   color: blueColor,
                   fontWeight: FontWeight.bold,
