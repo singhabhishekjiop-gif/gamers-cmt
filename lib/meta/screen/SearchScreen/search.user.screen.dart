@@ -60,7 +60,7 @@ class _SearchUserState extends State<SearchUser> {
             fontWeight: FontWeight.bold,
           ),
           decoration: InputDecoration(
-            hintText: 'Search gamers by username...',
+            hintText: 'Search people by username...',
             hintStyle: TextStyle(
               color: whiteColor,
               fontWeight: FontWeight.bold,
@@ -73,7 +73,7 @@ class _SearchUserState extends State<SearchUser> {
           : Container(
               child: Center(
                 child: Text(
-                  'FIND YOUR SQUAD',
+                  'FIND YOUR PEOPLE',
                   style: TextStyle(
                     color: whiteColor,
                     fontWeight: FontWeight.bold,
@@ -134,10 +134,10 @@ class _SearchUserState extends State<SearchUser> {
                   ),
                 ),
                 subtitle: Text(
-                  documentSnapshot.data()['userEmail'],
+                  'View profile',
                   style: TextStyle(
-                    color: whiteColor,
-                    fontWeight: FontWeight.bold,
+                    color: lightColor,
+                    fontWeight: FontWeight.normal,
                   ),
                 ),
               );
