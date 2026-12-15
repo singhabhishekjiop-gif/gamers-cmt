@@ -45,7 +45,7 @@ class FeedHelpers with ChangeNotifier {
           )),
       title: RichText(
         text: TextSpan(
-            text: 'ASCEND ',
+            text: 'ASCEND',
             style: TextStyle(
               color: whiteColor,
               fontWeight: FontWeight.bold,
@@ -53,7 +53,7 @@ class FeedHelpers with ChangeNotifier {
             ),
             children: [
               TextSpan(
-                text: 'ARENA',
+                text: '',
                 style: TextStyle(
                   color: blueColor,
                   fontWeight: FontWeight.bold,
@@ -217,7 +217,7 @@ class FeedHelpers with ChangeNotifier {
                               child: Text(
                                 documentSnapshot.data()['userName'],
                                 style: TextStyle(
-                                    color: greenColor,
+                                    color: whiteColor,
                                     fontWeight: FontWeight.bold,
                                     fontSize: 14.0),
                               ),
